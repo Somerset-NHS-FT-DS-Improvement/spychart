@@ -9,7 +9,6 @@ def seaborn_chart(data, figure_title=None, yaxis_label="Measure", figsize=(15, 5
     Seaborn SPC plotter.
     """
 
-    sns.set(style="whitegrid")
     fig, ax = plt.subplots(figsize=figsize, dpi=600)
 
     sns.lineplot(
